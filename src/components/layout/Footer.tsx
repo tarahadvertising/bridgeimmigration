@@ -9,10 +9,12 @@ export const Footer: React.FC = () => {
         {/* Brand Logo and Description */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-white/10">
           <Link to="/" className="h-10 sm:h-12 flex items-center">
-            <Logo variant="white" showText={true} />
+            <Logo showText={true} />
           </Link>
           <p className="text-xs text-white/60 max-w-md font-light leading-relaxed">
-            Bridge Immigration offers professional Schengen work permit representation, residency mappings, and direct employer sponsorship pipelines.
+            Bridge Immigration offers professional Schengen work permit
+            representation, residency mappings, and direct employer sponsorship
+            pipelines.
           </p>
         </div>
 
@@ -67,7 +69,6 @@ export const Footer: React.FC = () => {
               />
             </svg>
           </p>
-
         </div>
       </div>
     </footer>

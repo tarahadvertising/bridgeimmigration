@@ -23,7 +23,6 @@ export const Hero: React.FC = () => {
 
           {/* Left Text Content */}
           <div className="lg:col-span-7 flex flex-col items-start text-left">
-
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
